@@ -33,9 +33,11 @@
   --shadow-focus-ember: 0 0 0 2px rgba(255, 138, 61, 0.35);
 
   --gradient-pit-backdrop:
-    radial-gradient(64% 48% at 50% 42%, rgba(184, 82, 31, 0.14) 0%, rgba(26, 20, 18, 0) 70%),
-    radial-gradient(45% 35% at 14% 18%, rgba(255, 138, 61, 0.08) 0%, rgba(26, 20, 18, 0) 72%),
-    radial-gradient(42% 38% at 88% 82%, rgba(184, 82, 31, 0.10) 0%, rgba(26, 20, 18, 0) 70%);
+    radial-gradient(52% 38% at 50% 14%, rgba(242, 193, 78, 0.22) 0%, rgba(122, 83, 40, 0.10) 46%, rgba(19, 15, 14, 0) 78%),
+    radial-gradient(60% 50% at 50% 62%, rgba(158, 34, 43, 0.22) 0%, rgba(122, 83, 40, 0.08) 52%, rgba(19, 15, 14, 0) 78%),
+    radial-gradient(44% 40% at 12% 88%, rgba(124, 139, 153, 0.10) 0%, rgba(19, 15, 14, 0) 70%),
+    radial-gradient(44% 40% at 88% 88%, rgba(242, 193, 78, 0.11) 0%, rgba(19, 15, 14, 0) 70%),
+    linear-gradient(180deg, #1F1712 0%, #171110 52%, #130E0D 100%);
 
   --radius-sm: 4px;
   --radius-md: 6px;
