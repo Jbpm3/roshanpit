@@ -924,7 +924,67 @@ function App() {
   }
 
   return (
-    <main className="app-shell" id={searchedId === null ? 'landing' : activeTab}>
+    <>
+      <div className="pit-backdrop" aria-hidden="true">
+        <svg
+          viewBox="0 0 800 520"
+          preserveAspectRatio="xMidYMid slice"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <defs>
+            <radialGradient id="roshanPitGlow" cx="50%" cy="46%" r="38%">
+              <stop offset="0%" stopColor="var(--color-ember)" stopOpacity="0.22" />
+              <stop offset="55%" stopColor="var(--color-ember-deep)" stopOpacity="0.09" />
+              <stop offset="100%" stopColor="var(--color-background)" stopOpacity="0" />
+            </radialGradient>
+            <linearGradient id="roshanRiverFade" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stopColor="var(--color-intelligence)" stopOpacity="0" />
+              <stop offset="50%" stopColor="var(--color-intelligence)" stopOpacity="0.1" />
+              <stop offset="100%" stopColor="var(--color-intelligence)" stopOpacity="0" />
+            </linearGradient>
+          </defs>
+          <circle cx="400" cy="248" r="240" fill="url(#roshanPitGlow)" />
+          <path
+            d="M-40 40 C160 190, 290 250, 410 310 C550 380, 660 440, 840 530"
+            fill="none"
+            stroke="url(#roshanRiverFade)"
+            strokeWidth="56"
+          />
+          <path
+            d="M235 235 C235 152, 315 112, 410 116 C512 120, 578 175, 565 256 C552 332, 480 374, 386 368 C295 362, 235 316, 235 235 Z"
+            fill="none"
+            stroke="var(--color-border-strong)"
+            strokeWidth="2"
+          />
+          <path
+            d="M276 238 C276 176, 336 146, 408 150 C486 154, 536 196, 526 254 C516 310, 462 340, 390 336 C322 332, 276 296, 276 238 Z"
+            fill="none"
+            stroke="var(--color-border)"
+            strokeWidth="1.5"
+            strokeDasharray="10 8"
+          />
+          <path
+            d="M318 240 C318 202, 358 182, 406 184 C458 186, 492 214, 486 252 C480 288, 444 308, 394 304 C346 300, 318 278, 318 240 Z"
+            fill="none"
+            stroke="var(--color-ember-deep)"
+            strokeWidth="1.2"
+            strokeOpacity="0.55"
+          />
+          <circle
+            cx="402"
+            cy="244"
+            r="18"
+            fill="none"
+            stroke="var(--color-ember)"
+            strokeOpacity="0.35"
+            strokeWidth="1.5"
+          />
+          <circle cx="402" cy="244" r="4" fill="var(--color-ember)" fillOpacity="0.45" />
+          <line x1="252" y1="305" x2="294" y2="278" stroke="var(--color-border-strong)" strokeWidth="1.5" />
+          <line x1="504" y1="184" x2="544" y2="158" stroke="var(--color-border-strong)" strokeWidth="1.5" />
+        </svg>
+      </div>
+      <main className="app-shell" id={searchedId === null ? 'landing' : activeTab}>
       {searchedId !== null && (
         <header className="topbar">
           <Navbar
@@ -1289,6 +1349,7 @@ function App() {
 
       <footer className="dashboard-footer" />
     </main>
+    </>
   )
 }
 
