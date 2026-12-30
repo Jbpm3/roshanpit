@@ -55,7 +55,19 @@ function Landing({
   return (
     <div className="landing-shell">
       <div className="landing-hero">
-        <h1 className="landing-title">Roshan Pit</h1>
+        <div className="landing-brand-row">
+          <img
+            className="landing-logo"
+            src="/roshan-logo.png"
+            alt=""
+            width={42}
+            height={42}
+            decoding="async"
+          />
+          <h1 className="landing-title">
+            Roshan <span className="landing-title-accent">Pit</span>
+          </h1>
+        </div>
         <p className="landing-subtitle">
           Search any Dota 2 player by Steam persona name, 32-bit Friend ID, or
           64-bit Steam ID.

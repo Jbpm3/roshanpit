@@ -9,8 +9,23 @@ type NavbarProps = {
 function Navbar({ activeTab, onTabChange, onGoHome }: NavbarProps) {
   return (
     <nav className="navbar" aria-label="Main navigation">
-      <button type="button" className="navbar-link" onClick={onGoHome}>
-        Home
+      <button
+        type="button"
+        className="navbar-link navbar-brand"
+        aria-label="Roshan Pit home"
+        onClick={onGoHome}
+      >
+        <img
+          className="navbar-brand-logo"
+          src="/roshan-logo.png"
+          alt=""
+          width={22}
+          height={22}
+          decoding="async"
+        />
+        <span>
+          Roshan <span className="navbar-brand-accent">Pit</span>
+        </span>
       </button>
       <button
         type="button"
